@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HQ Panel — Tendencias de Mercado Libre Uruguay</title>
+<meta name="description" content="Herramienta personal que lee la API oficial de tendencias de Mercado Libre Uruguay para analizar ideas de productos.">
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --texto: #1d232b;
+    --suave: #5b6573;
+    --linea: #dfe3e8;
+    --acento: #2d6cdf;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #12151a;
+      --card: #1b2028;
+      --texto: #e8ecf1;
+      --suave: #9aa4b2;
+      --linea: #2a313c;
+      --acento: #6b9cff;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #12151a;
+    --card: #1b2028;
+    --texto: #e8ecf1;
+    --suave: #9aa4b2;
+    --linea: #2a313c;
+    --acento: #6b9cff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--texto);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 0 0 8px; }
+  .sub { color: var(--suave); margin: 0 0 24px; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--linea);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+  }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin: 4px 0; }
+  code {
+    background: var(--bg);
+    border: 1px solid var(--linea);
+    border-radius: 4px;
+    padding: 1px 5px;
+    font-size: 0.92em;
+  }
+  .acento { color: var(--acento); }
+  footer { color: var(--suave); font-size: 0.9rem; margin-top: 24px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>HQ Panel — Tendencias de Mercado Libre Uruguay</h1>
+  <p class="sub">Herramienta de uso personal de Guillermo Simones (Montevideo, Uruguay).</p>
+
+  <section>
+    <h2>Qué es</h2>
+    <p>HQ Panel es un panel personal que corre en la computadora del titular. Sirve para revisar información pública y llevar notas sobre ideas de productos para una actividad de reventa independiente.</p>
+  </section>
+
+  <section>
+    <h2>Para qué usa la API de Mercado Libre</h2>
+    <p>Usa únicamente el recurso de <strong>tendencias de búsqueda</strong> de Mercado Libre Uruguay (<code>/trends/MLU</code>):</p>
+    <ul>
+      <li>Consulta la lista de <span class="acento">50 términos</span> más buscados de la semana.</li>
+      <li>Lo hace <strong>una o dos veces por día</strong>, porque la información se actualiza semanalmente.</li>
+      <li>Guarda la lista en el panel local, con el orden que informa la API (crecimiento, búsquedas y popularidad).</li>
+      <li>El titular revisa los términos y decide manualmente qué le interesa.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Lo que la aplicación NO hace</h2>
+    <ul>
+      <li>No publica, edita ni elimina publicaciones.</li>
+      <li>No compra ni vende en nombre de nadie.</li>
+      <li>No envía mensajes a compradores ni a otros usuarios.</li>
+      <li>No accede a datos de cuentas de terceros ni a datos personales de compradores.</li>
+      <li>No revende ni comparte los datos de tendencias con terceros.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Alcance</h2>
+    <ul>
+      <li>Uso: personal, de una a diez personas.</li>
+      <li>Permiso solicitado: consulta de métricas e informes.</li>
+      <li>Datos: únicamente las tendencias públicas del sitio uruguayo.</li>
+    </ul>
+  </section>
+
+  <footer>
+    Contacto: [completar antes de publicar]
+  </footer>
+</main>
+</body>
+</html>
